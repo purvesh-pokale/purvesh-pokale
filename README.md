@@ -5,9 +5,9 @@ Hi, I'm Purvesh Pokale
 🚀 Software Developer
 
 ⚡ Tech Stack :- 
-  Python    SQL    Power BI
-  Pandas    NumPy
-  Flask     Git
+  | Python |   SQL |   Power BI |
+  | Pandas |   NumPy |
+  | Flask |    Git |
 
 
 🔥 Current Projects 
@@ -17,6 +17,7 @@ Hi, I'm Purvesh Pokale
 
 📫 Connect
 LinkedIn :- www.linkedin.com/in/purvesh-pokale-199846259
+
 Email :- pokalepurvesh2003@gmail.com
 
 
