@@ -1,16 +1,17 @@
 Hi, I'm Purvesh Pokale
 
-💻 Python Developer
-📊 Data Analyst
+💻 Python Developer |
+📊 Data Analyst |
 🚀 Software Developer
 
-⚡ Tech Stack
+⚡ Tech Stack :- 
   Python    SQL    Power BI
   Pandas    NumPy
   Flask     Git
 
 
-🔥 Current Projects
+🔥 Current Projects 
+
 • Employee EDA
 
 
