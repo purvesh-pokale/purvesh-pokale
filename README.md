@@ -1,16 +1,22 @@
-## Hi there 👋
+Hi, I'm Purvesh Pokale
 
-<!--
-**purvesh-pokale/purvesh-pokale** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Python Developer
+📊 Data Analyst
+🚀 Software Developer
 
-Here are some ideas to get you started:
+⚡ Tech Stack
+  Python    SQL    Power BI
+  Pandas    NumPy
+  Flask     Git
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+🔥 Current Projects
+• Employee EDA
+
+
+📫 Connect
+LinkedIn :- www.linkedin.com/in/purvesh-pokale-199846259
+Email :- pokalepurvesh2003@gmail.com
+
+
+
